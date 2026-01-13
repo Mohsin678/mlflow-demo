@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/677796296868086037/facb064266e64bb7bc893e89b1470cf3/artifacts
+end_time: 1768282746448
+entry_point_name: ''
+experiment_id: '677796296868086037'
+lifecycle_stage: active
+run_id: facb064266e64bb7bc893e89b1470cf3
+run_name: magnificent-bug-874
+run_uuid: facb064266e64bb7bc893e89b1470cf3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768282613718
+status: 3
+tags: []
+user_id: Home

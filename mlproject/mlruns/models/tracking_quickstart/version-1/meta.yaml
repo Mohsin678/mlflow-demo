@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1768282746322
+current_stage: None
+description: ''
+last_updated_timestamp: 1768282746322
+name: tracking_quickstart
+run_id: facb064266e64bb7bc893e89b1470cf3
+run_link: ''
+source: mlflow-artifacts:/677796296868086037/facb064266e64bb7bc893e89b1470cf3/artifacts/iris_model
+status: READY
+status_message: null
+storage_location: mlflow-artifacts:/677796296868086037/facb064266e64bb7bc893e89b1470cf3/artifacts/iris_model
+user_id: null
+version: 1
